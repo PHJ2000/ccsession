@@ -69,7 +69,7 @@ const usage = `ccsession - fzf frontend for agent session resume
 
 USAGE:
   ccsession [--all | --source <s>] [--exclude-dir <s>] # list -> fzf -> resume
-  ccsession list [--grep Q] [--exclude-dir S]         # TSV rows, or JSON with --json
+  ccsession list [--grep Q] [--regex] [--exclude-dir S] [--json] [--limit N] [--color M] [--no-color]
   ccsession preview [--query Q] [--regex] [--locator L] [--json] [--color M] [--no-color] <sessionId>
   ccsession resume-spec [--locator L] <sessionId> # print the resume target as JSON
   ccsession resume  [--locator L] <sessionId>     # chdir to original cwd, exec the agent
